@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rainfall-cleaner"
+version = "0.1.0"
+description = "Production-ready pipeline for cleaning messy rainfall CSV data."
+requires-python = ">=3.9"
+dependencies = [
+    "pandas>=2.0,<3",
+    "matplotlib>=3.5,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["rainfall_cleaner*"]
